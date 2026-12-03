@@ -1,0 +1,83 @@
+{
+  "run_type": "retrain_previously_selected_configuration",
+  "selection": "Winner from original notebook",
+  "search_repeated_in_this_run": false,
+  "smotenc_repeated_in_this_run": false,
+  "data": {
+    "source": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+    "sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "rows": 7043
+  },
+  "split_sizes": {
+    "train": 5634,
+    "test": 1409
+  },
+  "seed": 42,
+  "cv": {
+    "folds": 5,
+    "shuffle": true,
+    "metric": "f1"
+  },
+  "threshold": 0.5,
+  "threshold_source": "Fixed standard classification threshold",
+  "raw_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "model_parameters": {
+    "categorical_features": null,
+    "class_weight": "balanced",
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 0,
+    "learning_rate": 0.1,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "environment": {
+    "python": "3.12.14",
+    "created_at_utc": "2026-11-03T20:48:00.050893+00:00",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "checks": {
+    "serialization_equal": true,
+    "column_order_equal": true
+  }
+}

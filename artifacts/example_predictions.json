@@ -1,0 +1,14 @@
+[
+  {
+    "probability_churn": 0.009725311275114163,
+    "predicted_churn": 0
+  },
+  {
+    "probability_churn": 0.9063881324266406,
+    "predicted_churn": 1
+  },
+  {
+    "probability_churn": 0.15402499949441692,
+    "predicted_churn": 0
+  }
+]
